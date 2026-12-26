@@ -37,9 +37,9 @@ Takeaway:
 Homework:
 Blue team ( Hardening team )
 Cover controls via powershell or manual way ( windows server, windows workstation ) and bash or manual way ( Linux )
-1. Cover CIS control 4.4 ( Widnows Server and Lab-Server ) , 
-2. Cover CIS control 4.5 ( Windows workstation ),
-3. Cover CIS control 4.7 ( Widnows Server and Widnows workstation ),
-4. Cover CIS control 5.2 ( Widnows Server )
-5. Cover CIS control 7.3 ( Windows Server )
-6. Cover CIS control 10.1 ( Windows Workstation )
+✅ Done: 51. Cover CIS control 4.4 ( Widnows Server and Lab-Server ) , 
+✅ Done: 52. Cover CIS control 4.5 ( Windows workstation ),
+✅ Done: 53. Cover CIS control 4.7 ( Widnows Server and Widnows workstation ),
+✅ Done: 54. Cover CIS control 5.2 ( Widnows Server )
+✅ Done: 55. Cover CIS control 7.3 ( Windows Server )
+✅ Done: 56. Cover CIS control 10.1 ( Windows Workstation )
