@@ -23,6 +23,9 @@ Homework:
 ✅ Done: 3. Finish Windows Server Setup and config DC - Optional
 ✅ Done: 4. Create Github version of your homework result, each session takeaway - Mandatory
 ✅ Done: 5. Create 1 - 3 risk list based on the setup which you have done and put in your github repo - Mandatory
+               Temporarily disabling Memory Integrity on the host increased its exposure to threats; however, 
+               reducing the CPU allocation to the virtual machine resolved the performance issue, 
+               allowing Memory Integrity to be re-enabled
 ------------------------------------------------------------
 
 
