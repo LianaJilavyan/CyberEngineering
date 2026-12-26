@@ -41,6 +41,9 @@ Homework:
 Blue team ( Hardening team )
 Cover controls via powershell or manual way ( windows server, windows workstation ) and bash or manual way ( Linux )
 ✅ Done: 1. Cover CIS control 4.4 ( Widnows Server and Lab-Server ) , 
+Starting from Windows Server:
+checking the initial congis(Get-NetFirewallProfile)
+
 ✅ Done: 2. Cover CIS control 4.5 ( Windows workstation ),
 ✅ Done: 3. Cover CIS control 4.7 ( Widnows Server and Widnows workstation ),
 ✅ Done: 4. Cover CIS control 5.2 ( Widnows Server )
